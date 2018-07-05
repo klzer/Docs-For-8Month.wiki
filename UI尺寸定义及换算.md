@@ -1,4 +1,4 @@
-分辨率
+分辨率`<br/>`
 dpi:dot per inch, 一英寸上的像素数；windows默认dpi=96，Apple默认dpi=72;
 ppi:point per inch,类dpi概念；
 长度
