@@ -5,3 +5,16 @@
  h1,h2,h3,h4,h5,h6 {
   color: green;
   }
+# 派生选择器
+通过依据元素在其位置的上下文关系来定义样式，可以使标记更加简洁。
+strong {
+     color: red;
+     }
+
+h2 {
+     color: red;
+     }
+
+h2 strong {
+     color: blue;
+     }
