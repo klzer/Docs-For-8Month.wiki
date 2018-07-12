@@ -72,4 +72,11 @@ td.fancy {
 {
 color:red;
 }
+# 属性和值选择器
 
+下面的例子为 title="W3School" 的所有元素设置样式：
+
+[title=W3School]
+{
+border:5px solid blue;
+}
