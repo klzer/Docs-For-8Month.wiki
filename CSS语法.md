@@ -42,3 +42,13 @@ id 选择器即使不被用来创建派生选择器，它也可以独立发挥�
 	border: 1px dotted #000;
 	padding: 10px;
 	}
+# CSS 类选择器
+.center {text-align: center}
+
+<h1 class="center">
+This heading will be center-aligned
+</h1>
+
+<p class="center">
+This paragraph will also be center-aligned.
+</p>
