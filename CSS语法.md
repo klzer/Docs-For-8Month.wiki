@@ -26,3 +26,12 @@ h2 strong {
 #red {color:red;}
 
 #green {color:green;}
+## id 选择器和派生选择器
+#sidebar h2 {
+	font-size: 1em;
+	font-weight: normal;
+	font-style: italic;
+	margin: 0;
+	line-height: 1.5;
+	text-align: right;
+	}
