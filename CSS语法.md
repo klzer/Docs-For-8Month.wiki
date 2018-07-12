@@ -42,13 +42,34 @@ id 选择器即使不被用来创建派生选择器，它也可以独立发挥�
 	border: 1px dotted #000;
 	padding: 10px;
 	}
-# CSS 类选择器
+# 类选择器
 .center {text-align: center}
 
-<h1 class="center">
+<h5 class="center">
 This heading will be center-aligned
-</h1>
+</h5>
 
 <p class="center">
 This paragraph will also be center-aligned.
 </p>
+## 和 id 一样，class 也可被用作派生选择器：
+.fancy td {
+	color: #f60;
+	background: #666;
+	}
+## 元素也可以基于它们的类而被选择：
+td.fancy {
+	color: #f60;
+	background: #666;
+	}
+# 属性选择器
+
+对带有指定属性的 HTML 元素设置样式。
+
+**注释：只有在规定了 !DOCTYPE 时，IE7 和 IE8 才支持属性选择器。在 IE6 及更低的版本中，不支持属性选择。**
+
+[title]
+{
+color:red;
+}
+
