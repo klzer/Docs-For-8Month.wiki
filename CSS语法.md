@@ -35,3 +35,10 @@ h2 strong {
 	line-height: 1.5;
 	text-align: right;
 	}
+## 单独的选择器
+id 选择器即使不被用来创建派生选择器，它也可以独立发挥作用：
+
+#sidebar {
+	border: 1px dotted #000;
+	padding: 10px;
+	}
